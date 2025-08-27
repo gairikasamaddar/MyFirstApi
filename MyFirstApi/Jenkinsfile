@@ -28,7 +28,7 @@ pipeline {
 
         stage('Publish') {
             steps {
-                bat 'dotnet publish -c Release -o publish'
+                bat 'dotnet publish -c Release -o C:\\Deploy\\MyFirstApi'
             }
         }
     }
